@@ -4,8 +4,8 @@
 # ========================================================================================= #
 # File: GameDefines.hpp
 # ========================================================================================= #
-# Psyonix Build ID: 260918.75141.528314
-# Build Date: Sep 25 2026 18:53:47
+# Psyonix Build ID: 261001.2867.529371
+# Build Date: Oct  1 2026 01:06:51
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ
@@ -343,8 +343,8 @@ enum EClassCastFlag : uint32_t
 #define GOBJECTS_OFFSET          static_cast<uintptr_t>(0x024A0A80)
 
 // Game Build Info
-#define GPSYONIXBUILDID_STRING "260918.75141.528314"
-#define BUILDDATE_STRING       "Sep 25 2026 18:53:47"
+#define GPSYONIXBUILDID_STRING "261001.2867.529371"
+#define BUILDDATE_STRING       "Oct  1 2026 01:06:51"
 
 // Process Event
 #define ProcessEvent_Pattern	(const uint8_t*)""

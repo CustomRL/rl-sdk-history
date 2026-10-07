@@ -6929,6 +6929,7 @@ SFX_GoalExplosion_PowerStar.bnk
 SFX_GoalExplosion_Presents.bnk
 SFX_GoalExplosion_Quakey.bnk
 SFX_GoalExplosion_Quartz.bnk
+SFX_GoalExplosion_RIP.bnk
 SFX_GoalExplosion_RLCS_01.bnk
 SFX_GoalExplosion_RPGoldenLychee.bnk
 SFX_GoalExplosion_ReactiveShop01.bnk
