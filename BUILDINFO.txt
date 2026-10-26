@@ -1,4 +1,4 @@
-SteamBuildID: 25914621
+﻿SteamBuildID: 25914621
 (offset) BuildDate:            0x022B5198
 (offset) GPsyonixBuildID:      0x022B5188
 (offset) GMalloc:              0x023B8E90
