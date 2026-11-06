@@ -4,8 +4,8 @@
 # ========================================================================================= #
 # File: AkAudio_structs.hpp
 # ========================================================================================= #
-# Psyonix Build ID: 261013.63066.530866
-# Build Date: Oct 13 2026 17:54:27
+# Psyonix Build ID: 261031.63733.533021
+# Build Date: Oct 31 2026 17:59:52
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ
