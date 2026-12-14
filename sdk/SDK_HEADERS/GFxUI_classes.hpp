@@ -4,8 +4,8 @@
 # ========================================================================================= #
 # File: GFxUI_classes.hpp
 # ========================================================================================= #
-# Psyonix Build ID: 261031.63733.533021
-# Build Date: Oct 31 2026 17:59:52
+# Psyonix Build ID: 261208.8323.537086
+# Build Date: Dec  8 2026 02:40:00
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ
@@ -147,6 +147,28 @@ enum class EWeatherVariant : uint8_t
         return uClassPointer;                                                                                                              \
     }
 #endif 
+
+// Class GFxUI.GFxBinkVideo
+// 0x0028 (0x0060 - 0x0088)
+class UGFxBinkVideo : public UObject
+{
+public:
+	struct FPointer                                    pVideo;                                        // 0x0060 (0x0008) [0x0000000000003002] (CPF_Const | CPF_Native | CPF_Transient)
+	struct FScriptDelegate                             __OnFinished__Delegate;                        // 0x0068 (0x0020) [0x0000000000400000] (CPF_NeedCtorLink)
+	uint8_t                                          __OnFinished__Delegate_UnknownData00[0x8];     // 0x0070 (0x0008) FIX WRONG SIZE OF PREVIOUS PROPERTY  [Original:0x0020, Missing: 0x0008]
+
+public:
+    STATIC_CLASS_GETTER(UObject::FindClass("Class GFxUI.GFxBinkVideo"))
+	float GetPosition();
+	float GetDuration();
+	bool IsPlaying();
+	static void SetMasterVolume(float Volume);
+	void SetClipVolume(float Volume);
+	void SetPaused(bool bPaused);
+	void Stop();
+	bool Play(const class FString& MovieName, bool optionalBLoop);
+	void OnFinished(class UGFxBinkVideo* video, bool bStopped);
+};
 
 // Class GFxUI.GFxEngine
 // 0x00C8 (0x0060 - 0x0128)
@@ -324,6 +346,7 @@ public:
 	class UGameViewportClient* GetGameViewportClient();
 	void RequestGarbageCollection(EGFxCollectionMode optionalMode, bool optionalBImmediate);
 	void SetPriority(uint8_t NewPriority);
+	bool SetExternalVideo(const class FString& Resource, class UGFxBinkVideo* video);
 	bool SetExternalTexture(const class FString& Resource, class UTexture* Texture);
 	void SetExternalInterface(class UObject* H);
 	void SetTimingMode(EGFxTimingMode Mode);

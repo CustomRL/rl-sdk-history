@@ -4,8 +4,8 @@
 # ========================================================================================= #
 # File: OnlineSubsystemSteamworks_classes.hpp
 # ========================================================================================= #
-# Psyonix Build ID: 261031.63733.533021
-# Build Date: Oct 31 2026 17:59:52
+# Psyonix Build ID: 261208.8323.537086
+# Build Date: Dec  8 2026 02:40:00
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ
@@ -1010,12 +1010,12 @@ public:
 };
 
 // Class OnlineSubsystemSteamworks.IpNetDriverSteamworks
-// 0x0018 (0x0320 - 0x0338)
+// 0x0018 (0x0340 - 0x0358)
 class UIpNetDriverSteamworks : public UTcpNetDriver
 {
 public:
-	uint32_t                                           bSteamSocketsOnly : 1;                         // 0x0320 (0x0004) [0x0000000000004000] [0x00000001] (CPF_Config)
-	uint8_t                                          UnknownData00[0x14];                          // 0x0324 (0x0014) MISSED OFFSET
+	uint32_t                                           bSteamSocketsOnly : 1;                         // 0x0340 (0x0004) [0x0000000000004000] [0x00000001] (CPF_Config)
+	uint8_t                                          UnknownData00[0x14];                          // 0x0344 (0x0014) MISSED OFFSET
 
 public:
     STATIC_CLASS_GETTER(UObject::FindClass("Class OnlineSubsystemSteamworks.IpNetDriverSteamworks"))

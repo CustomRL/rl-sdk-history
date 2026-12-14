@@ -4,8 +4,8 @@
 # ========================================================================================= #
 # File: Core_parameters.hpp
 # ========================================================================================= #
-# Psyonix Build ID: 261031.63733.533021
-# Build Date: Oct 31 2026 17:59:52
+# Psyonix Build ID: 261208.8323.537086
+# Build Date: Dec  8 2026 02:40:00
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ

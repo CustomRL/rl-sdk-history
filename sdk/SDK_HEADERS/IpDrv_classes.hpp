@@ -4,8 +4,8 @@
 # ========================================================================================= #
 # File: IpDrv_classes.hpp
 # ========================================================================================= #
-# Psyonix Build ID: 261031.63733.533021
-# Build Date: Oct 31 2026 17:59:52
+# Psyonix Build ID: 261208.8323.537086
+# Build Date: Dec  8 2026 02:40:00
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ
@@ -1816,14 +1816,17 @@ public:
 };
 
 // Class IpDrv.TcpNetDriver
-// 0x0080 (0x02A0 - 0x0320)
+// 0x00A0 (0x02A0 - 0x0340)
 class UTcpNetDriver : public UNetDriver
 {
 public:
 	uint8_t                                          UnknownData00[0x58];                          // 0x02A0 (0x0058) MISSED OFFSET
 	uint32_t                                           AllowPlayerPortUnreach : 1;                    // 0x02F8 (0x0004) [0x0000000000004000] [0x00000001] (CPF_Config)
 	uint32_t                                           LogPortUnreach : 1;                            // 0x02FC (0x0004) [0x0000000000004000] [0x00000001] (CPF_Config)
-	uint8_t                                          UnknownData01[0x20];                          // 0x0300 (0x0020) MISSED OFFSET
+	uint32_t                                           bKeepListenSocketAcrossTravel : 1;             // 0x0300 (0x0004) [0x0000000000004000] [0x00000001] (CPF_Config)
+	float                                              PendingResocketSilence;                        // 0x0304 (0x0004) [0x0000000000004000] (CPF_Config)  
+	int32_t                                            PendingResocketMaxAttempts;                    // 0x0308 (0x0004) [0x0000000000004000] (CPF_Config)  
+	uint8_t                                          UnknownData01[0x34];                          // 0x030C (0x0034) MISSED OFFSET
 
 public:
     STATIC_CLASS_GETTER(UObject::FindClass("Class IpDrv.TcpNetDriver"))
