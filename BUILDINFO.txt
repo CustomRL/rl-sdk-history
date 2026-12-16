@@ -1,8 +1,8 @@
-SteamBuildID: 27220806
-(offset) BuildDate:            0x022F9198
-(offset) GPsyonixBuildID:      0x022F9188
-(offset) GMalloc:              0x0240B940
-(offset) GNames:               0x0253C468
-(offset) GObjects:             0x0253C4B0
+SteamBuildID: 27406836
+(offset) BuildDate:            0x022FC198
+(offset) GPsyonixBuildID:      0x022FC188
+(offset) GMalloc:              0x0240E940
+(offset) GNames:               0x0253F468
+(offset) GObjects:             0x0253F4B0
 GPsyonixBuildID:               261208.8323.537086
-BuildDate:                     Dec  8 2026 02:40:00
+BuildDate:                     Dec 15 2026 09:17:29

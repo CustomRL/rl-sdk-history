@@ -270,8 +270,9 @@ $=
 12328713
 126850618
 127790040
-13.244.123.1:15002
-13.60.24.105:15026
+13.245.3.219:15045
+13.37.235.193:15089
+13.60.80.238:15043
 131604430
 131999924
 13202239
@@ -288,15 +289,13 @@ $=
 145181758
 145729899
 149183929
-15.207.76.48:15008
-15.228.30.188:15034
-15.237.60.246:15056
+15.207.75.252:15084
+15.229.137.210:15082
 152495567
 153428546
 154254446
 154975369
 156469730
-16.162.46.33:15001
 160834650
 163050895
 164239606
@@ -311,9 +310,9 @@ $=
 178173487
 178503705
 179777931
-18.157.22.83:15040
-18.170.196.203:15002
-18.88.5.253:15006
+18.157.22.167:15034
+18.170.201.139:15056
+18.88.13.97:15015
 180152651
 181039166
 1823784
@@ -501,11 +500,10 @@ $=
 2x1_A_MIC
 2x1_B_MIC
 3
-3.101.183.160:15014
-3.142.62.252:15028
-3.237.251.71:15086
-3.25.183.213:15005
-3.252.143.163:15049
+3.101.220.4:15029
+3.129.219.184:15075
+3.237.151.194:15053
+3.26.120.23:15009
 300666254
 30081093
 302132722
@@ -539,15 +537,14 @@ $=
 335605506
 337234019
 339095463
-34.165.84.75:15094
-34.18.198.33:15114
+34.165.146.206:15108
+34.18.193.100:15093
 34264552
 344326044
 345655576
 347673293
 347863342
-35.73.58.32:15021
-35.94.185.193:15024
+35.73.53.139:15073
 350110318
 350957044
 351741106
@@ -642,6 +639,7 @@ $=
 43925172
 439537318
 439552872
+44.247.121.47:15023
 44136135
 442195848
 442642508
@@ -662,6 +660,7 @@ $=
 467456456
 469125242
 469432344
+47.129.120.94:15012
 471193391
 472324009
 474189259
@@ -753,7 +752,8 @@ $=
 53687427
 537720211
 539101092
-54.255.170.157:15009
+54.229.63.30:15047
+54.46.77.33:15086
 542201494
 542617795
 545311446
@@ -1874,98 +1874,98 @@ AchievementClassCollection_TA
 AchievementDelegates
 AchievementDetails
 AchievementId
-AchievementImage_All_Fours_90_
+AchievementImage_All_Fours_46_
 AchievementImage_An_Inch_and
-AchievementImage_An_Inch_and_6.2_Miles_93_
-AchievementImage_Barras_Bravas_87_
-AchievementImage_Best_of_the_Bunch_140_
-AchievementImage_Brave_the_Elements_125_
-AchievementImage_Break_Shot_66_
-AchievementImage_Buckminster_x10_128_
-AchievementImage_Budding_Artist_113_
-AchievementImage_Buzzer_Beater_112_
-AchievementImage_Car_Collector_60_
-AchievementImage_Certifiable_115_
-AchievementImage_Champion_57_
-AchievementImage_Clean_Sheet_77_
-AchievementImage_Coming_On_Strong_134_
-AchievementImage_Damage_Control_126_
-AchievementImage_Don't_Look_Back_95_
-AchievementImage_Double_Up_79_
-AchievementImage_Drift_King_97_
-AchievementImage_Drill_Sergeant_68_
-AchievementImage_Drops_in_the_Bucket_61_
-AchievementImage_Family,_Not_Friends_96_
+AchievementImage_An_Inch_and_6.2_Miles_49_
+AchievementImage_Barras_Bravas_43_
+AchievementImage_Best_of_the_Bunch_96_
+AchievementImage_Brave_the_Elements_81_
+AchievementImage_Break_Shot_22_
+AchievementImage_Buckminster_x10_84_
+AchievementImage_Budding_Artist_69_
+AchievementImage_Buzzer_Beater_68_
+AchievementImage_Car_Collector_16_
+AchievementImage_Certifiable_71_
+AchievementImage_Champion_13_
+AchievementImage_Clean_Sheet_33_
+AchievementImage_Coming_On_Strong_90_
+AchievementImage_Damage_Control_82_
+AchievementImage_Don't_Look_Back_51_
+AchievementImage_Double_Up_35_
+AchievementImage_Drift_King_53_
+AchievementImage_Drill_Sergeant_24_
+AchievementImage_Drops_in_the_Bucket_17_
+AchievementImage_Family,_Not_Friends_52_
 AchievementImage_Far,_Far_Away
-AchievementImage_Far,_Far_Away..._55_
-AchievementImage_Far,_Far_Away.._55_
-AchievementImage_Fast_Break_111_
-AchievementImage_Feather_in_Your_Recap_75_
-AchievementImage_First-Timer_86_
-AchievementImage_Friendly_88_
-AchievementImage_Full_Course_127_
-AchievementImage_GG_116_
+AchievementImage_Far,_Far_Away..._11_
+AchievementImage_Far,_Far_Away.._11_
+AchievementImage_Fast_Break_67_
+AchievementImage_Feather_in_Your_Recap_31_
+AchievementImage_First-Timer_42_
+AchievementImage_Friendly_44_
+AchievementImage_Full_Course_83_
+AchievementImage_GG_72_
 AchievementImage_Get_Up,_Mr
-AchievementImage_Get_Up,_Mr._Bubbles!_121_
-AchievementImage_Gladiator_91_
-AchievementImage_Good_Times_130_
-AchievementImage_Grease_Monkey_63_
-AchievementImage_Heartbreaker_99_
-AchievementImage_Helen's_Pride_59_
-AchievementImage_Hot_Shot,_Part_Two_102_
-AchievementImage_Icing_the_Cake_109_
-AchievementImage_Infinite_Power!_118_
-AchievementImage_Join_the_Club!_135_
-AchievementImage_Know_the_Drill_83_
-AchievementImage_Left_Wing,_Right_Wing_110_
-AchievementImage_Mad_Scientist_108_
-AchievementImage_Metaverse_124_
-AchievementImage_Minute_to_Win_it_69_
-AchievementImage_My_World_is_Fire_103_
-AchievementImage_Natural_Progression_100_
-AchievementImage_New_Challenger_137_
-AchievementImage_New_Profile_Who_This?_131_
-AchievementImage_One_Better_114_
-AchievementImage_People_Person_138_
-AchievementImage_Perfect_Start_81_
-AchievementImage_Pick-Me_Up_71_
-AchievementImage_Pitch_Veteran_64_
-AchievementImage_Psycho-Master_Exploder_107_
-AchievementImage_Rank_Up_133_
-AchievementImage_Registered_Voter_123_
-AchievementImage_Ride_or_Die_94_
-AchievementImage_Rider's_Block_65_
-AchievementImage_Rocket_Repleter_122_
-AchievementImage_Rocketeer_62_
-AchievementImage_Ruthless_106_
-AchievementImage_SARPBC_Forever_74_
-AchievementImage_Savage_105_
-AchievementImage_Sea_Turtle_120_
-AchievementImage_Singles_Club_80_
-AchievementImage_Sky_High_89_
-AchievementImage_Spectacular_104_
-AchievementImage_Speed_Demon_70_
-AchievementImage_Squad_Goals_139_
-AchievementImage_Still_A_Show-Off_82_
-AchievementImage_Stocked_54_
-AchievementImage_Stopped_Cold_119_
-AchievementImage_Storm_Trooper_129_
-AchievementImage_Super_Victorious_56_
-AchievementImage_Survival_of_the_Fittest_98_
-AchievementImage_Team_Player_73_
-AchievementImage_The_Streak_58_
-AchievementImage_Throwback_101_
-AchievementImage_Tinkerer_85_
-AchievementImage_Together_is_Better_136_
-AchievementImage_Trade_Secret_132_
-AchievementImage_Traveler_84_
-AchievementImage_Trifecta_117_
-AchievementImage_Triple_Threat_78_
-AchievementImage_Turbocharger_67_
-AchievementImage_Virtuoso_53_
-AchievementImage_Wall-Crawler_72_
-AchievementImage_Winner_76_
-AchievementImage_Winning_is_Winning_92_
+AchievementImage_Get_Up,_Mr._Bubbles!_77_
+AchievementImage_Gladiator_47_
+AchievementImage_Good_Times_86_
+AchievementImage_Grease_Monkey_19_
+AchievementImage_Heartbreaker_55_
+AchievementImage_Helen's_Pride_15_
+AchievementImage_Hot_Shot,_Part_Two_58_
+AchievementImage_Icing_the_Cake_65_
+AchievementImage_Infinite_Power!_74_
+AchievementImage_Join_the_Club!_91_
+AchievementImage_Know_the_Drill_39_
+AchievementImage_Left_Wing,_Right_Wing_66_
+AchievementImage_Mad_Scientist_64_
+AchievementImage_Metaverse_80_
+AchievementImage_Minute_to_Win_it_25_
+AchievementImage_My_World_is_Fire_59_
+AchievementImage_Natural_Progression_56_
+AchievementImage_New_Challenger_93_
+AchievementImage_New_Profile_Who_This?_87_
+AchievementImage_One_Better_70_
+AchievementImage_People_Person_94_
+AchievementImage_Perfect_Start_37_
+AchievementImage_Pick-Me_Up_27_
+AchievementImage_Pitch_Veteran_20_
+AchievementImage_Psycho-Master_Exploder_63_
+AchievementImage_Rank_Up_89_
+AchievementImage_Registered_Voter_79_
+AchievementImage_Ride_or_Die_50_
+AchievementImage_Rider's_Block_21_
+AchievementImage_Rocket_Repleter_78_
+AchievementImage_Rocketeer_18_
+AchievementImage_Ruthless_62_
+AchievementImage_SARPBC_Forever_30_
+AchievementImage_Savage_61_
+AchievementImage_Sea_Turtle_76_
+AchievementImage_Singles_Club_36_
+AchievementImage_Sky_High_45_
+AchievementImage_Spectacular_60_
+AchievementImage_Speed_Demon_26_
+AchievementImage_Squad_Goals_95_
+AchievementImage_Still_A_Show-Off_38_
+AchievementImage_Stocked_10_
+AchievementImage_Stopped_Cold_75_
+AchievementImage_Storm_Trooper_85_
+AchievementImage_Super_Victorious_12_
+AchievementImage_Survival_of_the_Fittest_54_
+AchievementImage_Team_Player_29_
+AchievementImage_The_Streak_14_
+AchievementImage_Throwback_57_
+AchievementImage_Tinkerer_41_
+AchievementImage_Together_is_Better_92_
+AchievementImage_Trade_Secret_88_
+AchievementImage_Traveler_40_
+AchievementImage_Trifecta_73_
+AchievementImage_Triple_Threat_34_
+AchievementImage_Turbocharger_23_
+AchievementImage_Virtuoso_9_
+AchievementImage_Wall-Crawler_28_
+AchievementImage_Winner_32_
+AchievementImage_Winning_is_Winning_48_
 AchievementManager
 AchievementManagerArchetype
 AchievementManager_TA
@@ -3702,6 +3702,7 @@ AlphaRGB
 AlphaRecolor
 AlphaRefVal
 AlphaReflectionMask
+AlphaReward_MIC
 AlphaScaleBias
 AlphaScaleOverDensity
 AlphaScaleOverLife
@@ -3775,17 +3776,12 @@ AlwaysReport
 AlwaysShowInSelectedPlatforms
 AlwaysVisible
 AmbBoost
-AmbBoost_01
-AmbBoost_02
 AmbBoost_Bubbles_PS
-AmbBoost_Flames_PS
 AmbBoost_L
 AmbBoost_R
 Ambient
 AmbientBoost
 AmbientBoostMesh
-AmbientBoost_01
-AmbientBoost_02
 AmbientBoost_L
 AmbientBoost_R
 AmbientBrightness
@@ -4038,7 +4034,6 @@ AnimNotify_TriggerTurntableEvent_TA
 AnimNotify_ViewShake
 AnimObject
 AnimOwner
-AnimParam
 AnimPitchOffset
 AnimPlayRate
 AnimRotationOnly
@@ -4091,6 +4086,7 @@ AnimateAntenna
 AnimateAttachment
 AnimateBody
 AnimateParametersComponent_X
+AnimateParams
 AnimateSlotChange
 AnimateWheels
 Animated
@@ -5200,6 +5196,10 @@ Anthem_S23ItemShop
 Anthem_S23ItemShop_SF
 Anthem_S23ItemShop_T
 Anthem_S23ItemShop_T_SF
+Anthem_S25ItemShop01
+Anthem_S25ItemShop01_SF
+Anthem_S25ItemShop01_T
+Anthem_S25ItemShop01_T_SF
 Anthem_S5_Feature_01
 Anthem_S5_Feature_02
 Anthem_SFX_BirthdayBall_T
@@ -7038,14 +7038,7 @@ AvatarSmall_FrameNeutral
 AvatarSmall_FramePersonal
 AvatarSmall_Shadow
 AvatarTexture
-Avatar_76561198015275455_64
-Avatar_76561198074747853_64
-Avatar_76561198142418854_64
-Avatar_76561198289198123_64
-Avatar_76561198333625568_64
-Avatar_76561198353853004_64
-Avatar_76561198378879861_64
-Avatar_76561198428466979_64
+Avatar_76561199032951440_64
 Avatar_Default
 Avatarborder_10YearBirthday_02_T
 Avatarborder_10YearBirthday_02_T_SF
@@ -7166,34 +7159,12 @@ BBR
 BBT_ByActorClass
 BBT_ByActorTag
 BBT_MAX
-BB_Back_00_D
-BB_Back_00_N
-BB_Back_Tire_00_D
-BB_Back_Tire_00_N
-BB_Blank_Skin_D
-BB_Body_Curv
-BB_Body_D
-BB_Body_FXMasks
-BB_Body_NORM
-BB_Chassis_D
-BB_Chassis_Masks
-BB_Chassis_N
-BB_Default_Skin_D
-BB_Default_Skin_RGB_fix
 BB_Field
-BB_Flying_Loop
-BB_Front_00_D
-BB_Front_00_N
-BB_Front_Tire_00_D
-BB_Front_Tire_00_N
 BB_Grounds
-BB_HeadLight_02_LF
-BB_HeadLight_LF
 BB_Lights
 BB_OOB
 BB_OOB2
 BB_SFX
-BB_Supersonic
 BBall_BackBoard
 BBall_Concrete
 BBall_Rim
@@ -7550,7 +7521,6 @@ B_Text_Brightness
 B_Text_Scale
 B_TransformInput
 B_Words
-Baacklit_MAT
 Back Center
 Back Dissolve Tiling X
 Back Dissolve Tiling Y
@@ -7603,7 +7573,6 @@ Background_Gray
 Background_ScoreBoard
 Background_Tile
 Backgrounds
-Backlit
 Backslash
 BacktraceCrashDumps
 BacktraceToken
@@ -7809,12 +7778,13 @@ BallLoc
 BallLocComp
 BallLocMICName
 BallLocMic
-BallLocSkybox
 BallLocation
 BallLocationColor
 BallLocationComponent_TA
 BallLocationModifier
 BallLocationModifierLimits
+BallLocation_MAT
+BallLocation_MAT_INST
 BallLocatorArrow_Clarity_Mat
 BallLocatorArrow_Mat
 BallLocatorArrow_SM
@@ -8379,8 +8349,6 @@ Beam_MAT
 Beam_MAT_INST
 Beam_PS
 Beams
-Bear_MAT
-Bear_MAT_MIC
 BearerAuthTicket
 Beat Strength
 BeatBumpOffsetAmount
@@ -8585,8 +8553,6 @@ Black Color Tiling
 BlackBG?
 BlackBoost
 BlackBorder
-BlackBox
-BlackBox_PS
 BlackColor
 BlackEmissive
 BlackID
@@ -8896,7 +8862,6 @@ BlueprintType_Unrevealed
 Blueprints
 BlueprintsBodyTextLine0
 BlueprintsBodyTextLine1
-BlueprintsWalkthrough
 BlurAmount
 BlurBloomKernelSize
 BlurEffect
@@ -9002,11 +8967,6 @@ Body_All_MIC
 Body_All_Mat
 Body_Alokin_T
 Body_Atoyot_T
-Body_BB_AT
-Body_BB_AnimSet_90p
-Body_BB_Blue_TThumbnail
-Body_BB_Red_TThumbnail
-Body_BB_SK
 Body_BB_T
 Body_Backfire
 Body_Backfire_SF
@@ -9016,7 +8976,6 @@ Body_Backfire_Textures
 Body_Banjo_T
 Body_Banjo_T_SF
 Body_Bawu_T
-Body_Berry_Physics
 Body_Berry_T
 Body_Berry_T_SF
 Body_BlankSkin
@@ -9499,7 +9458,6 @@ Body_Zippy
 Body_Zippy_SF
 Body_Zippy_T
 Body_Zippy_T_SF
-Bodymask red use blankskin
 Bokeh
 BokehTexture
 Bokeh_7Sided_Dirty
@@ -9586,7 +9544,6 @@ Boom_Text_Explosion
 Boom_Text_MIC
 BoomerBall
 Boost
-Boost Anim
 BoostActivated_FF
 BoostActivationSHake
 BoostAmount
@@ -9603,12 +9560,8 @@ BoostBlendInTime
 BoostBlendOutTime
 BoostBody
 BoostComponent
-BoostConeInnerFlare_T
 BoostConeMesh
 BoostConeMesh02
-BoostConeMesh_Moving
-BoostCone_Distort_Master_MIC
-BoostCone_Distort_Master_Mat
 BoostCone_Flame_Grad_MIC
 BoostCone_Flame_Grad_Mat
 BoostCone_Flame_MIC
@@ -9622,7 +9575,6 @@ BoostControl1
 BoostControl2
 BoostControl3
 BoostControl4
-BoostControl5
 BoostControlIdx
 BoostControls
 BoostDiff
@@ -9773,6 +9725,7 @@ Boost_AlphaReward
 Boost_AlphaReward_SF
 Boost_AlphaReward_T
 Boost_AlphaReward_T_SF
+Boost_Alpha_Loop
 Boost_AnimatedLines_T
 Boost_AnimeSmoke_T
 Boost_AnimeSmoke_T_SF
@@ -9819,7 +9772,6 @@ Boost_Bubble_SF
 Boost_Bubble_T
 Boost_Bubble_T_SF
 Boost_Bubble_Textures
-Boost_Bubbles_Loop
 Boost_Burnout
 Boost_Burnout_Online
 Boost_Burnout_Online_SF
@@ -10845,9 +10797,12 @@ BreakAllConnections
 BreakAllConnectionsFrom
 BreakConnectionTo
 BreakConstraint
+BreakDistort_MAT
 BreakFX
+BreakFacetedPattern_N
 BreakFractureComponent
 BreakFree
+BreakGlitchy_MAT
 BreakOffIsolatedIslands
 BreakOffPartsInRadius
 BreakOutActor_Platform_TA
@@ -10859,6 +10814,9 @@ BreakTime
 BreakUp
 BreakUpPosition
 BreakUpTile
+Break_ChromaBlur_Burst_MIC
+Break_Intro_PS
+Break_Outro_PS
 BreakingHorsePower
 Breakout
 BreakoutBall
@@ -11002,15 +10960,9 @@ BrushedMetal_Normal
 BrushedRimMetal
 BrushedTreadMetal
 BtmLayerSpeed
-BubbleBrightness
 BubbleGrid_N
-BubbleSplash_Mat
-Bubble_MIC
-Bubble_Mat
 Bubbles
 Bubbles Normal Intensity
-Bubbles_FB_N_T
-Bubbles_FB_T
 BubblySwitch
 Bucket
 BucketAverage
@@ -11978,6 +11930,7 @@ CamOverridePostProcessAlpha
 CamPostProcessSettings
 CamReplay
 CamRot
+CamShake02
 CamX
 CamY
 CamZ
@@ -12932,6 +12885,7 @@ CausticMap2
 Caustics
 CausticsColor
 CausticsMask_RGB_T
+CausticsNoMip_D
 Caustics_D
 CautionTape_Text
 CavityColor
@@ -13649,6 +13603,8 @@ ChosenMapType
 ChosenMaps
 Chr
 Chroma-distance
+ChromaBlur
+ChromaBlurParticle_MAT
 ChromaValue
 ChromaticAbberation
 ChromaticAberration_Intensity
@@ -14858,6 +14814,7 @@ Cloud_Outer_Amount
 Cloud_Outer_Sharpness
 Cloud_Shadow
 Cloud_Sharpness
+Cloud_T
 Cloud_Tile
 Clouds
 Clouds Noise Power
@@ -14871,7 +14828,6 @@ Clouds_01_PS
 Clouds_02_T
 Clouds_Lihgter
 Clouds_NoMips_T
-Clouds_RGB_Soft_T
 Clouds_RGB_T
 Clouds_T
 Cloudy
@@ -15295,7 +15251,6 @@ ColorDark
 ColorDiffuse
 ColorDiffuse2
 ColorDiffuse3
-ColorDotsBG
 ColorEdgeLineWeight Far
 ColorEdgeLineWeight Near
 ColorEdgeOpacity
@@ -15773,6 +15728,7 @@ ConditionalUpdateFriendInMap
 ConditionalValue
 Conditions
 Cone
+Cone2Size
 ConeAngle
 ConeAxis
 ConeColor
@@ -15785,6 +15741,7 @@ ConeMaxAngle
 ConeRadius
 ConeShape
 ConeSides
+ConeSize
 ConeTexture
 ConeVertex
 Cone_Width_Bottom
@@ -16322,6 +16279,7 @@ CoreReflectionBrightness
 CoreReflectionIntensity
 CoreSaturation
 CoreShape
+CoreSphere
 CoreStrength
 CoreTintIntensity
 Core_Color
@@ -17989,7 +17947,6 @@ CubeBall
 CubeColor
 CubeMap
 CubeMapPosition
-CubeMapSaturation
 CubeMapSphere_PS
 CubeMapVisibleOnly
 CubeMap_01
@@ -18934,9 +18891,6 @@ DarkAccentColor
 DarkBlueScreenVignette
 DarkCar
 DarkCar_Boost_SM
-DarkCar_Front_LF_02_Mat
-DarkCar_Front_LF_Mat
-DarkCar_HeadLight_LF
 DarkCar_MIC
 DarkCar_PackName
 DarkClouds_T
@@ -25547,7 +25501,6 @@ DetailHeightScale
 DetailIconImage
 DetailIconImageURL
 DetailIconTask
-DetailLines
 DetailMode
 DetailMultiply
 DetailNoise
@@ -26002,7 +25955,6 @@ Dirt_PS
 Dirt_Puff_01_MIC
 Dirty
 DirtyLens_D
-DirtyLens_Pack
 DirtyObject
 DirtyObjects
 DirtyPhysicsFrame
@@ -27182,8 +27134,6 @@ DustEmitterName
 DustParticles
 Dust_Mat
 Dust_T
-DustyFlare_Flicker_MIC
-DustyFlare_Mat
 DustyFlare_Thick_Mat
 DustyFlare_Thick_Team1_MIC
 DustyFlare_Thick_Team2_MIC
@@ -29476,9 +29426,6 @@ End_NoiseAmount
 End_OrbitNoiseAmount
 End_VertNoiseAmount
 Endo_BoostMesh_SM
-Endo_Chassis_D
-Endo_Chassis_N
-Endo_Chassis_RGB
 Enemy
 EnemyCars
 EnemyCarsProxyType
@@ -31600,8 +31547,8 @@ Exiting
 Exotic
 ExoticName
 Exp
-ExpToonySketch_MAT
-ExpToonySketch_MIC
+Exp_CircleGradient_MAT
+Exp_Generic_Sphere_SM
 Expand
 ExpandRatio
 ExpandTransition
@@ -31650,7 +31597,6 @@ ExpiredProducts
 ExpiredProductsSet
 ExpiredTitle
 ExpiresSeconds
-ExplBanjoFullScreen_MAT
 Explode
 ExplodeGoal
 ExplodeLocation
@@ -31693,7 +31639,6 @@ ExplosionRotation
 ExplosionShake
 ExplosionSound
 ExplosionSound2
-ExplosionSoundState
 ExplosionTier
 ExplosionTime
 ExplosionVelScale
@@ -32114,7 +32059,6 @@ Explosion_October_T_SF
 Explosion_OldCRT_T
 Explosion_OldCRT_T_SF
 Explosion_OpticOrange01_T
-Explosion_PS
 Explosion_PWR_V4
 Explosion_Paintball_T
 Explosion_Paintball_T_SF
@@ -32239,13 +32183,11 @@ Explosion_SplitEnergy_SF
 Explosion_SplitEnergy_T
 Explosion_SplitEnergy_T_SF
 Explosion_Stage_T
-Explosion_StarBeam_Noise_02_Grey
 Explosion_StarBeam_T
 Explosion_StarBeam_T_SF
 Explosion_StylizedFlame_T
 Explosion_StylizedSmoke_T
 Explosion_SunFlower
-Explosion_SunsetEffgy01_FxActor
 Explosion_SunsetEffgy01_T
 Explosion_SunsetEffgy01_T_SF
 Explosion_TBM_T
@@ -32936,7 +32878,6 @@ FSMPartPoolSize
 FSM_DEFAULTRECYCLETIME
 FSRGBMLAABlendPixelShader
 FSRGBMLAAEdgeDetectionPixelShader
-FS_BlackBox_MAT
 FSceneDepthImageFilterPixelShader
 FScreenPixelShader
 FScreenVertexShader
@@ -34303,7 +34244,6 @@ FireBall
 FireBallObstacle
 FireBallObstacleEnabled
 FireBalls
-FireBurst_01_T
 FireColor
 FireColor1
 FireColor2
@@ -34411,6 +34351,7 @@ FiveHit_None
 FixFOV
 FixPhysicsBoxTranslation
 FixVertexNormals
+FixVertexNormals02
 Fixed
 FixedAdjustSimTimeRate
 FixedCameraSettings
@@ -34986,14 +34927,12 @@ Flare or Beam (0-1)
 FlareCOlor1
 FlareColor2
 FlareColorValue
-FlareDirt_T
 FlareMask
 FlareMask_01
 FlareMask_02
 FlareSide_D
 FlareTex
 FlareTextureA
-Flare_SideColor_01
 Flare_SpiralRainbow
 Flare_X01_D
 Flarelight
@@ -35060,7 +34999,6 @@ Flicker_Contrast
 Flicker_Interval
 Flicker_Length
 Flickering
-FlickeringB_T
 Flickr
 FlightTime
 Flip
@@ -35206,7 +35144,6 @@ Flow Emissive Multiplier
 Flow Speed
 FlowDesaturate
 FlowDirection
-FlowDistance
 FlowEnergyEmissive
 FlowFrequency
 FlowMap
@@ -35308,7 +35245,6 @@ FlyChance
 FlyDescription
 FlyLabel
 FlyType
-FlyingSound
 FlyingTowardsBall
 Fnatic
 FnxVoiceData
@@ -35907,8 +35843,6 @@ Frec
 Frecuency
 Frecuency01
 FrecuencyY
-FreddyBear_GE_anim
-FreddyBear_GE_anim_SK
 FreddyGlow
 Free
 FreeAnims
@@ -36429,10 +36363,8 @@ FullPath
 FullPush
 FullRotationMax
 FullRotationScalar
-FullScreenDistort_RGB_T
 FullScreenSizeX
 FullScreenSizeY
-FullScreen_MIC
 FullString
 FullTeamIndex
 FullThrottleTime
@@ -38311,7 +38243,6 @@ GenerateReport
 GenerateRotationPoints
 GenerateTradeInQuantities
 Generated
-GeneratedBand
 GeneratedBotName
 GeneratedData
 GeneratedEvents
@@ -41049,7 +40980,6 @@ Ghost
 GhostBall_TimeInGoal
 GhostEyes
 GhostGaming
-GhostHand_CloudyTXT
 GhostSKAlpha
 GhostSKSize
 Ghostly WPO
@@ -41379,8 +41309,8 @@ GoalExplosionRevealStart
 GoalExplosionSeqName
 GoalExplosionSettings
 GoalExplosionSlot
-GoalExplosion_SunsetEffigy01_End
-GoalExplosion_SunsetEffigy01_Start
+GoalExplosion_Break
+GoalExplosion_Break_End
 GoalExplosions
 GoalExtent
 GoalFX
@@ -41717,7 +41647,6 @@ Gradient_Hardness
 Gradient_Holes_Intensity
 Gradient_Intensity_Multiplier
 Gradient_Offset
-Gradient_Offset_M
 Gradient_Opacity
 Gradient_Preset_Cpicker
 Gradient_Preset_Mask
@@ -45289,7 +45218,6 @@ HatchThiccness_MIN
 HatchThiccness_Max
 HatchTile
 Hatch_Pattern
-Hatching
 Hats
 HauntedAudio
 HauntedBall
@@ -45595,9 +45523,9 @@ HighPrecisionGBuffers
 HighQuality
 HighQualityShaderName
 HighQualityShaders
-HighRes_Sphere_SM
 HighScorer
 HighSeedIdx
+HighSphere_SM
 HighestAerialCar
 HighestFoundUnlock
 HighestId
@@ -45931,6 +45859,7 @@ HotCore_Offset
 HotIntensity
 HotSharpness
 HotShotPartTwo
+HotSourceSize
 HotSpotBrightness
 HotSpot_Glow
 HotSpots
@@ -46213,7 +46142,6 @@ IceTint_03
 IceTint_Intensity
 IceTransition
 Ice_01_D
-Ice_01_D_T
 Ice_Cold
 Ice_Color
 Ice_Falloff
@@ -46704,7 +46632,6 @@ ImportTasks
 ImportTest
 ImportTimeStamp
 Import_Body_BlankSkin
-Import_EdgeMasks
 ImportantStatEvents
 ImportedData
 ImposterPylons
@@ -48759,6 +48686,7 @@ IntroCarsTemplates
 IntroCheckpointName
 IntroCinematicTutorial_FTE_State
 IntroElementOffset
+IntroFX
 IntroMax
 IntroMin
 IntroOrbitFalloff
@@ -48859,7 +48787,6 @@ InvertWebbingMask
 InvertWing
 Invert_Direction
 Invert_Grunge
-Invert_Scene
 Inverted
 InvertedBall
 InvertedBrightness
@@ -50741,25 +50668,6 @@ LV_Public
 LX
 LY
 LZ
-L_Front_Light_01
-L_Front_Light_02
-L_TailLight_02
-L_clavicle
-L_elbow
-L_indexA
-L_indexB
-L_indexC
-L_middleA
-L_middleB
-L_middleC
-L_ringA
-L_ringB
-L_ringC
-L_shoulder
-L_thumbA
-L_thumbB
-L_thumbC
-L_wrist
 Label
 LabelMaxWidth
 LabelOverlayParamTexture
@@ -51552,7 +51460,6 @@ LerpBlend
 LerpColor
 LerpCylinderUV
 LerpDownSpeed
-LerpLight
 LerpNoise
 LerpNoiseTiling
 LerpPlacement
@@ -52076,6 +51983,7 @@ LiquidColor
 LiquidColorMultiplier(painted)
 LiquidColorMultiplier(unpainted)
 LiquidGlow
+LiquidGold_02_MAT
 LiquidOpacityMultiplier
 LiquidTexture
 Liquid_Color
@@ -53093,7 +53001,6 @@ MAT_DepthBlackout
 MAT_DepthBlackout2
 MAT_FinishAIGroup
 MAT_FinishAnimControl
-MAT_GalacticGate_Rebuild
 MAT_GarageMetaOpaque
 MAT_GarageMetal
 MAT_GarageMetalDark
@@ -53110,7 +53017,6 @@ MAT_LevelColorationLitLightmapUVs
 MAT_MetalPaintable_Master
 MAT_Metal_Master
 MAT_Nameplate
-MAT_NewWorldChassis
 MAT_PaintedMetal
 MAT_PaintedMetal_Decals
 MAT_Park_BannerFlag00
@@ -53130,7 +53036,6 @@ MAT_UtopiaMasterSnow
 MAT_UtopiaMaster_IVTK
 MAT_Utopia_BalusterMask
 MAT_Utopia_Lattice02
-MAT_Wheel_FXlMaster
 MAVS_DiffuseTextureAlpha
 MAVS_MAX
 MAVS_MaskTextureBlue
@@ -53286,7 +53191,6 @@ MFT_TeamIndex
 MFT_X
 MFT_XY
 MFT_Y
-MF_Noisemaker_Gradient
 MGAL_MAX
 MGAL_Member
 MGAL_Owner
@@ -53314,17 +53218,15 @@ MICToChange
 MICToOverride
 MICValueOverrideCurve
 MIC_Antenna_CandyCane
-MIC_BB_Chassis
 MIC_BigBannerLogo_2Sided
 MIC_Body_Grain
 MIC_Body_Octane
+MIC_Body_Octane_Stars
 MIC_Body_Paintable_All
 MIC_Body_Ron
 MIC_CS_Trim00_IVTK
 MIC_Chassis_Grain
 MIC_Control
-MIC_GalacticGate
-MIC_GalacticGate_Paint
 MIC_GarageMetal_PlatformBits
 MIC_HAT_RegularChristmasTree
 MIC_Hat_Unihorn
@@ -53572,7 +53474,6 @@ MX_AdamBurgess_SARPBCTheme
 MX_AdamBurgess_ThrowbackAnthem
 MX_AeroChord_DropIt
 MX_Album_BHM2022_T
-MX_Anthem_Trap_01
 MX_Anthems_2ts_Vol1_T
 MX_Anthems_2ts_Vol1_T_SF
 MX_Anthems_AL3JANDRO_HHM2021_T
@@ -54242,6 +54143,7 @@ MapsConfig_TA
 MapsIdx
 MapsToAdd
 MapsToRemove
+MapsToUseDefaultProduct
 Maps_Pristine
 Mar
 MarbleContrast
@@ -54469,7 +54371,6 @@ Masterpiece
 Mat
 MatCap_Texture
 MatCurve
-MatDispenser
 MatIdx
 MatIndex
 MatInst
@@ -54478,7 +54379,6 @@ MatInstColor
 MatInstConst
 MatOverride
 Mat_Black
-Mat_DiffuseAndRGB_Rebuild
 Match
 Match Ended
 Match Started
@@ -58191,7 +58091,6 @@ Nebula_Distortion_U_Mult
 Nebula_Distortion_V_Mult
 Nebula_U_Mult
 Nebula_V_Mult
-Neck
 NeedPassword
 Needle
 Needle On
@@ -59373,7 +59272,7 @@ Noise_Smoke_01_N
 Noise_Smoke_01_Pack
 Noise_Smoke_02_Pack
 Noise_Smoke_03_Pack
-Noise_Spots_RGB_T_nomip
+Noise_Spots_02_RGB_T
 Noise_Swirls_01_Pack
 Noise_Tiling
 Noise_U
@@ -59387,7 +59286,6 @@ NoisemapTiling
 Noisestorm_CrabRave
 Noisy
 NoisyTexture
-Nolights_Freddy_T
 Non Metal - Spec Power
 Non Metal - Specular
 NonAnimated
@@ -62141,6 +62039,7 @@ OpacityPerSecond
 OpacityPower
 OpacitySign
 OpacityTexture
+OpacityThreshold
 OpacityTrail
 OpacityTransitionSeconds
 OpacityVal
@@ -62862,6 +62761,7 @@ OutputVolume
 Outputs
 Outro
 OutroAnim
+OutroFX
 OutroGradientFalloff
 OutroGradientOffset
 OutroRotationGradientOffset
@@ -64431,6 +64331,8 @@ PanningOffset
 PanningSpeed
 PapaKhan_GetToU
 PapaKhan_GetToU_RLedit
+PaperBits_SM_MAT
+PaperBurst_v1_SM
 Paraguay_World_Cup_2026_Champion
 Paraguay_World_Cup_2026_Champion_Gold
 ParalaxShadows
@@ -64446,6 +64348,7 @@ Param2
 Param3
 Param4
 ParamArray
+ParamDisp
 ParamGroup
 ParamIdx
 ParamKeysAndValues
@@ -65442,7 +65345,7 @@ PeoplePerson
 PeoplePerson_CompletedMatches
 Pepe_Body_BlankSkin
 Pepe_Body_D
-Pepe_Body_D_SM
+Pepe_Body_Stars_RGB
 Pepe_Flames
 Pepe_Parts_RGB
 PerBoneIncrease
@@ -68164,6 +68067,52 @@ Playerbanner_LuminousAirplane02_T
 Playerbanner_LuminousAirplane02_T_SF
 Playerbanner_RocketLabs
 Playerbanner_RocketLabs_SF
+Playerbanner_S15Rewards00
+Playerbanner_S15Rewards14
+Playerbanner_S15Rewards15
+Playerbanner_S15Rewards16
+Playerbanner_S15Rewards17
+Playerbanner_S15Rewards18
+Playerbanner_S15Rewards19
+Playerbanner_S15Rewards20
+Playerbanner_S15Rewards21
+Playerbanner_S15Rewards22
+Playerbanner_S15Rewards23
+Playerbanner_S15Rewards24
+Playerbanner_S15Rewards25
+Playerbanner_S15Rewards26
+Playerbanner_S15Rewards56
+Playerbanner_S15Rewards57
+Playerbanner_S15Rewards58
+Playerbanner_S15Rewards59
+Playerbanner_S15Rewards60
+Playerbanner_S15Rewards61
+Playerbanner_S15Rewards62
+Playerbanner_S15Rewards63
+Playerbanner_S15Rewards64
+Playerbanner_S15Rewards65
+Playerbanner_S15Rewards66
+Playerbanner_S15Rewards67
+Playerbanner_S15Rewards68
+Playerbanner_S15Rewards69
+Playerbanner_S15Rewards70
+Playerbanner_S15Rewards71
+Playerbanner_S15Rewards72
+Playerbanner_S15Rewards73
+Playerbanner_S15Rewards74
+Playerbanner_S15Rewards75
+Playerbanner_S15Rewards76
+Playerbanner_S15Rewards77
+Playerbanner_S15RewardsBG
+Playerbanner_S15RewardsBG2
+Playerbanner_S15Rewards_SL0
+Playerbanner_S15Rewards_SL1
+Playerbanner_S15Rewards_SL2
+Playerbanner_S15Rewards_SL3
+Playerbanner_S15Rewards_SL4
+Playerbanner_S15Rewards_SL5
+Playerbanner_S15Rewards_SL6
+Playerbanner_S15Rewards_SL7
 Playerbanner_Smoke
 Playerbanner_Smoke_SF
 Playerbanner_SubSandwich
@@ -74589,8 +74538,6 @@ RZRKT_DREAD_RLedit
 R_ Brightness
 R_Diffuse
 R_Emissive
-R_Front_Light_01
-R_Front_Light_02
 R_Hardness
 R_Normal
 R_Offset
@@ -74600,7 +74547,6 @@ R_Softness
 R_SpecAmount
 R_SpecPower
 R_Speed
-R_TailLight_02
 R_TentaclesRippleIntensity
 R_TentaclesRippleSpeed
 R_Text_Brightness
@@ -74609,22 +74555,6 @@ R_Tile
 R_TransformInput
 R_Use Diffuse
 R_Words
-R_clavicle
-R_elbow
-R_indexA
-R_indexB
-R_indexC
-R_middleA
-R_middleB
-R_middleC
-R_ringA
-R_ringB
-R_ringC
-R_shoulder
-R_thumbA
-R_thumbB
-R_thumbC
-R_wrist
 Race Camera Preference
 RaceDay_Cam
 RadSummerPlaylistThumb
@@ -74643,7 +74573,6 @@ RadialDistortionSpeed
 RadialFX
 RadialForceMode
 RadialGradDensity
-RadialGradientExponential_MATF
 RadialGradientRadius
 RadialLength
 RadialMaskMult
@@ -74667,7 +74596,6 @@ RadialUV_Distortion_DetailTex
 RadialUV_Distortion_MainText
 RadialUVs
 RadialVelocity
-Radial_Coords01_D
 Radial_Coords_01_Pack
 Radial_Generic_01_Pack
 Radial_Generic_Tiling_Pack
@@ -74927,7 +74855,6 @@ RankedRumble
 RankedSnowDay
 RankedSoccarStandard
 RankedSoloDuel
-RankedSoloStandard
 RankedStandard
 RankedTeamDoubles
 RankedUnlock
@@ -75440,7 +75367,6 @@ RedChannelSharpen
 RedChannelXTile
 RedChannelYTile
 RedColor
-RedFlash
 RedIntensity
 RedLights
 RedMask
@@ -75556,7 +75482,6 @@ Reflection tint color
 Reflection tint color multiplier
 Reflection,Spec,Height Mask
 ReflectionAmount
-ReflectionAmount(1.5)
 ReflectionBrightness
 ReflectionBrightnessShark
 ReflectionBrightness_Tire
@@ -75916,7 +75841,6 @@ RemainingTime
 RemapIndex
 RemapUV
 Remap_Dissolve
-Remap_Value_MF
 Remappable
 RemappableType
 Remappable_All
@@ -77037,7 +76961,6 @@ ResetPickups
 ResetPingTimers
 ResetPitch
 ResetPlayerMovementInput
-ResetPlayerTradePopupSetting
 ResetPlayers
 ResetPoolVisibility
 ResetPreviewActorMesh
@@ -77370,7 +77293,6 @@ RewindEmitterInstance
 RewindEmitterInstances
 RewindPointInterval
 RiLightBear
-RiLightBear0
 Ribbon Fade
 Ribbon or Sprite (0-1)
 RibbonEnd
@@ -77559,9 +77481,6 @@ Rim_Int
 Rim_Intensity
 Rim_Light
 Rim_Lighting
-Rim_Lightning_01_D
-Rim_Lightning_01_E
-Rim_Lightning_01_N
 Rim_N
 Rim_Normal
 Rim_Opacity_Detail
@@ -78658,7 +78577,7 @@ SFX_Ball
 SFX_BallCannon
 SFX_Beachball
 SFX_Bladeball
-SFX_Boost_Bubbles
+SFX_Boost_Alpha
 SFX_Boost_Standard
 SFX_Car_Boost
 SFX_Car_Boost_SF
@@ -78673,8 +78592,9 @@ SFX_GlobalEvents
 SFX_GlobalEvents_SF
 SFX_GoalEvent
 SFX_GoalEvent_SF
-SFX_GoalExplosion_SunsetEffigy01
+SFX_GoalExplosion_Break
 SFX_GoalExplosions
+SFX_GoalExplosions_SF
 SFX_GodBall
 SFX_GoldenLychee
 SFX_Impacts
@@ -78761,7 +78681,6 @@ SIXAXIS_Gyro
 SIndex
 SK
 SKC
-SKFreddy
 SKGaming
 SKM
 SKMComp
@@ -78812,7 +78731,6 @@ SMT_Internet
 SMT_Invalid
 SMT_LAN
 SMT_MAX
-SM_Box
 SM_ExactFit
 SM_FlipReset_Dome
 SM_Lotus_Erode
@@ -78845,7 +78763,6 @@ SPECMASK_MASK_RED
 SPECMASK_MASK_TEXTURE_RGB
 SPMF_CameraDotNormal
 SPMF_TertiaryMaterial
-SPMF_TertiaryMaterial_v2022
 SPMF_TrimColorAndFinish
 SP_Default
 SP_InitialOnly
@@ -79816,7 +79733,6 @@ Scene_Desaturation
 Scene_HighLights
 Scene_ImageGrainScale
 Scene_InterpolationDuration
-Scene_Invert_Mat
 Scene_MidTones
 Scene_Shadows
 Scene_TonemapperScale
@@ -79957,12 +79873,10 @@ ScreenColor
 ScreenDir
 ScreenDirt
 ScreenDisplayActor_TA
-ScreenDistortIntensity
 ScreenDoorNoiseTexture
 ScreenDoorNoiseTextureName
 ScreenFXBrightness
 ScreenFX_Color
-ScreenFX_MAT
 ScreenGlow_Color
 ScreenGlow_Intensity
 ScreenHeight
@@ -79989,7 +79903,6 @@ ScreenSpaceAlpha
 ScreenSpaceFog
 ScreenTex
 ScreenToOpen
-ScreenTransition
 ScreenWidth
 ScreenX
 ScreenY
@@ -80184,6 +80097,7 @@ SeasonTournamentDesc0
 SeasonTournamentDesc1
 SeasonTournamentDesc2
 SeasonTournamentRewards
+SeasonTournamentWalkthrough
 SeasonTournamentWalkthroughTitle
 SeasonWeek
 Season_TA
@@ -83532,7 +83446,6 @@ SharpReflections
 SharpSkin
 Sharpen
 Sharpen Emebers
-SharpenAlphaMask
 SharpenGradientMask
 Sharpness
 ShatterShot_OOB_Exploration
@@ -83959,7 +83872,6 @@ ShowBanner
 ShowBindings
 ShowBindingsModal_ErrorMessage
 ShowBlockedInteractionError
-ShowBlogPanel
 ShowCabinedReminder
 ShowCategories
 ShowChoosePrimaryScreen
@@ -84475,7 +84387,6 @@ SkinColor2HueShift
 SkinCylinderUV
 SkinDefaultProductID0
 SkinDefaultProductID1
-SkinDiffuseTexture
 SkinDistortNoise
 SkinFControls
 SkinFlags
@@ -84493,12 +84404,10 @@ SkinParameters
 SkinProduct
 SkinProductID
 SkinProductToAdd
-SkinRGBA
 SkinSets
 SkinSettings
 SkinSlot
 SkinSlotIndex
-SkinTextures
 SkinType
 Skin_AbstractSwirls_T
 Skin_AbstractSwirls_T_SF
@@ -84581,8 +84490,6 @@ Skin_AutoSplitTone_T_SF
 Skin_AutoVirtusPro_01_T
 Skin_AutoVitality_01_T
 Skin_AutoVitality_01_T_SF
-Skin_BB_v2_MIC
-Skin_BB_v2_MIC_fix
 Skin_Backfire_Flames
 Skin_Backfire_Flames_SF
 Skin_Backfire_Flames_T
@@ -86139,7 +86046,6 @@ Skin_Octane_Rodo_T_SF
 Skin_Octane_Ruleone_024_T
 Skin_Octane_Ruleone_024_T_SF
 Skin_Octane_S23RLCS01_T
-Skin_Octane_SM_RGB2
 Skin_Octane_Sakura_T
 Skin_Octane_SamTrT
 Skin_Octane_SamTrT_SF
@@ -87516,7 +87422,6 @@ Sky
 Sky01_Mat
 SkyBoxFilter_Mat
 SkyBoxHelpers
-SkyBoxSM_Dispenser
 SkyBrightness
 SkyColor
 SkyCurves
@@ -87556,7 +87461,6 @@ Sky_SnowNight_UTO_MAT
 Sky_ThunderStorm_Assets
 Sky_Upper
 Skybox
-SkyboxSM
 Skybreak_DaniDemand_TheEpicOctopusSong
 Skybreak_DaniDemand_TheEpicOctopusSong_RLedit
 Skybreak_Lightbringer_VIP
@@ -87685,7 +87589,6 @@ SmallBones1*Subtracter
 SmallBones1*Transform
 SmallBones1*TransformOffset
 SmallBoostsCollected
-SmallBubbles
 SmallFont
 SmallFontName
 SmallImage
@@ -87958,6 +87861,8 @@ SoftnessLERP
 Soil
 SolRisingAndBanaati_Arise
 SolRisingAndBanaati_Arise_RLedit
+SolarCore_MAT
+Solar_ChromaBlur_Burst_MIC
 Solary
 Solid
 SolidAlpha
@@ -88327,7 +88232,6 @@ SparklesTile
 Sparkles_02_Brightness
 Sparkles_02_Tile
 Sparkles_Brightness
-Sparkles_M_T
 Sparks
 Sparks or Dust (0-1)
 Sparks, Strokes or Clouds
@@ -88453,7 +88357,6 @@ SpawnRefCount
 SpawnRot
 SpawnRotation
 SpawnSelectedArchetype
-SpawnSm
 SpawnSoundCue
 SpawnSpot
 SpawnSpotLocation
@@ -88861,6 +88764,7 @@ Speed_Pedals
 Speed_Texture
 Speed_U
 Speed_V
+Speed_Y
 SpeedupCue
 Sphere
 Sphere01
@@ -88929,7 +88833,6 @@ Splash
 Splash01
 Splash01_N
 SplashDecal_T
-SplashHit
 SplashScreen_CopyrightInfo
 SplashScreen_ThirdPartyCopyrightInfo
 SplashScreen_VersionInfo_F
@@ -89749,7 +89652,6 @@ StaticDecals
 StaticDestructibleComponent
 StaticEmitterCollectionActor
 StaticFind
-StaticFrame
 StaticFrictionWithDynamicShapes
 StaticFrictionWithStaticShapes
 StaticGetValidatedAnchorPosition
@@ -89787,7 +89689,6 @@ StaticMeshLODInfo
 StaticMeshTerrain
 StaticMeshToAttach
 StaticMeshes
-StaticNoise_MAT
 StaticOnServerConnectionClose
 StaticOverrideBlendParams
 StaticParameters
@@ -90122,7 +90023,6 @@ StoredChat
 StoredChatData_TA
 StoredChatHistory
 StoredParameters
-Storm
 StormTrooper
 Str
 StrLen
@@ -90135,7 +90035,6 @@ StrValue2
 Strafe
 StrafeLeft
 StrafeRight
-Strands_T
 Strange
 Strange param
 StreakBrightness
@@ -90703,6 +90602,7 @@ SuccessStrip
 SuccessTitle
 SuccessfulCount
 SuccessfulGoal
+Sucky
 SuckyElement
 SuckyGradFalloff
 SuckyGradSize
@@ -90748,7 +90648,6 @@ Sunday
 Sunless_Video_Participant
 Sunless_Video_Participant_Creator
 SunlightPosition
-SunsetEffgy01_PS
 Super
 SuperArchWay02
 SuperBench01
@@ -90769,7 +90668,6 @@ SuperRegionID
 SuperRegion_X
 SuperRegions
 SuperSonic
-SuperSonic Anim
 SuperSonicConfig
 SuperSonicEnd
 SuperSonicEndState
@@ -90810,7 +90708,6 @@ SupersonicParticleColor
 SupersonicRight
 SupersonicS
 SupersonicSColor
-SupersonicSound
 SupersonicStreaks_Mat
 SupersonicStreaks_Team1_MIC
 SupersonicStreaks_Team2_MIC
@@ -92092,7 +91989,6 @@ TT_Precaching
 TT_Saving
 TUTBallCamBody
 TUTBallCamTitle
-TVFlash
 TViewTarget
 TW
 TXT1TilingY
@@ -92106,9 +92002,6 @@ TZ_MAX
 TZ_UTC
 T_Color
 T_Emissive
-T_Explosion_SunsetEffigy01_ET
-T_Explosion_SunsetEffigy01_N
-T_Explosion_SunsetEffigy_BlueMask
 T_Normal
 T_Reflection
 T_TDS_Specular01
@@ -92172,8 +92065,6 @@ Tail
 Tail Light Color
 TailLightBrightness
 TailLightColor
-TailLight_L
-TailLight_R
 TailSize
 Tail_Amount
 Tail_Gradient
@@ -93397,7 +93288,6 @@ ThumbMouseButton
 ThumbMouseButton2
 ThumbSpeed
 ThumbSpeed0-1
-Thumb_Banner_Ishihara
 Thumb_Blueprint_23_Revealed
 Thumb_Blueprint_25_Revealed
 Thumb_Blueprint_27_Revealed
@@ -93406,8 +93296,8 @@ Thumb_Blueprint_29_Revealed
 Thumb_Blueprint_30_Revealed
 Thumb_Blueprint_31_Revealed
 Thumb_Blueprint_32_Revealed
-Thumb_Border_Default
 Thumb_EngineAudio_D
+Thumb_Skin_Stars
 Thumbnail
 Thumbnail Render
 Thumbnail Render Warmup Time
@@ -93456,6 +93346,7 @@ ThumbnailWarmup
 ThumbnailWheelAsset
 ThumbnailWheelMesh
 ThumbnailWidth
+Thumbnail_Break
 ThumbnailsCreatedSinceLastPurge
 Thursday
 Tick
@@ -93915,7 +93806,6 @@ TintableRosterFrame
 TintableStripFadedEdges
 TintableStripFadedEdgesLong
 TintableVignetteBackdrop
-TintedFrame
 TinyCrowd
 TinyFont
 TinyFontName
@@ -94017,9 +93907,6 @@ Tire_Falcon_S_Textures
 Tire_Falcon_T2
 Tire_Falcon_T2_Textures
 Tire_HeightRatio
-Tire_Lighting_01_D
-Tire_Lighting_01_E
-Tire_Lighting_01_N
 Tire_Lights
 Tire_Metallic_Specular_Intensity
 Tire_Moose_Orion
@@ -94808,7 +94695,6 @@ TradeId
 TradeImpulseSpeed
 TradeIn
 TradeInAlreadyOwnFullCollection
-TradeInBMDupeHelp
 TradeInCategoryMenuMovie
 TradeInConfig
 TradeInConfig_TA
@@ -95123,7 +95009,6 @@ TransitionLocation
 TransitionMap
 TransitionMapCmdLine
 TransitionMaskNoiseInt
-TransitionNoise
 TransitionNoiseIntensity
 TransitionParams
 TransitionRotation
@@ -95177,9 +95062,6 @@ TransparencyThreshold
 Transparent
 TrapGarage
 TrapResetTime
-Trap_01_EpicSave
-Trap_01_Goal
-Trap_01_MVP
 TrappedCaptureTime
 TrappedHorizontalSpeed
 TrappedHoverHeight
@@ -96376,9 +96258,6 @@ UniversalUVs_Spec
 UniversalUVs_SpecMetallicAO
 Universal_Logo_Env
 Universal_Map_Transform
-Universal_Noise_55_RGB
-Universal_Noise_60_RGB
-Universal_Noise_Normal
 Unknown
 UnknownDetails
 UnknownError
@@ -97608,7 +97487,6 @@ UserCloudInterface
 UserCloudMetadata
 UserColor
 UserColorableAttr
-UserControllerPopup
 UserData
 UserDefinedSpaceActor
 UserFiles
@@ -98801,8 +98679,6 @@ WHEEL_Atlantis
 WHEEL_Atlantis_SF
 WHEEL_Atlantis_T
 WHEEL_Atlantis_T_SF
-WHEEL_BB_Back_MIC
-WHEEL_BB_Front_MIC
 WHEEL_Ballistic
 WHEEL_Ballistic_SF
 WHEEL_Ballistic_T
@@ -99288,6 +99164,7 @@ WallBounceBackDistance
 WallBounceBlend
 WallBounceSpeed
 WallBounces
+WallBreak_Voroni_Rand_SM
 WallComp
 WallCrawler
 WallDiffuseColor
@@ -99300,6 +99177,7 @@ WallSpecColor
 WallTimeMinutes
 WallTransReachSpec
 WallTurnMargin
+Wall_SM
 Wallet
 WalletArchetype
 WalletCurrencies
@@ -99794,8 +99672,6 @@ Wheel_Aventurine02_T
 Wheel_AventurineAnimated_T
 Wheel_AventurineLTE_T
 Wheel_BB_Back
-Wheel_BB_Back_01_SM
-Wheel_BB_Front_SM
 Wheel_BB_Front_T
 Wheel_Babymaker_T
 Wheel_Babymaker_T_SF
@@ -105634,6 +105510,7 @@ algorithm
 alpha1
 alpha2
 alphaUp
+alpha_reward_thumbnail
 anActor
 anglebased
 animation
@@ -112231,7 +112108,6 @@ body_bawu
 body_bawu_SF
 body_bawu_T_SF
 body_bb
-body_bb.Body_BB_SK
 body_bb_SF
 body_bb_T_SF
 body_beak
@@ -113097,7 +112973,6 @@ boost_elm
 boost_elm_SF
 boost_elm_T
 boost_elm_T_SF
-boost_end
 boost_energyburst
 boost_energyburst_SF
 boost_energyburst_T
@@ -113232,7 +113107,6 @@ boost_iconcolors_SF
 boost_icywisp
 boost_icywisp_SF
 boost_icywisp_T_SF
-boost_idle
 boost_illgraph
 boost_illgraph_SF
 boost_illgraph_T
@@ -113687,7 +113561,6 @@ boost_starbeam_bw_SF
 boost_starrynight
 boost_starrynight_SF
 boost_starrynight_T_SF
-boost_start
 boost_stellarspecter
 boost_sticky02
 boost_sticky02_SF
@@ -113854,8 +113727,6 @@ bright
 brightness01
 brightness02
 brightness03
-bubble_og
-bubbles_thumbnail
 buildings
 burn_color
 buttonIndex
@@ -114159,8 +114030,6 @@ eSZ_MAX
 eSZ_RIGHT
 eSZ_TOP
 eUnited
-ear_l
-ear_r
 edge sparkles
 edge_intensity
 edgetilingforthumbnail
@@ -114178,7 +114047,6 @@ emissive_band_brightness
 emissiveblend
 emissivefresnelnormalinfluence
 en
-en_nozzle_JNT
 en_panel_left_JNT
 en_panel_left_a_JNT
 en_panel_left_b_JNT
@@ -115373,7 +115241,6 @@ explosion_stylizedsmoke
 explosion_stylizedsmoke_SF
 explosion_stylizedsmoke_T_SF
 explosion_sunseteffgy01
-explosion_sunseteffgy01.Meshes.FreddyBear_GE_anim_SK
 explosion_sunseteffgy01_SF
 explosion_team01
 explosion_team01_SF
@@ -115427,12 +115294,6 @@ explosion_windy
 expr
 extension
 eye distance
-eye_l
-eye_r
-eyebrow_l
-eyebrow_r
-eyelid_l
-eyelid_r
 eyes
 eyesMovement
 fBottomSafeZone
@@ -116797,11 +116658,6 @@ flag_xgames_SF
 flag_za
 flags0
 flags1
-flame_MAT
-flap_left_b_JNT
-flap_left_c_JNT
-flap_right_b_JNT
-flap_right_c_JNT
 flicker_speed
 flipped
 float1
@@ -118429,7 +118285,6 @@ invert
 ip_addresses
 isGolden
 is_visible
-jaw
 jstncrdbl
 jstncrdbl_Creator
 key_magic
@@ -120142,6 +119997,7 @@ pe1dc9b85d25ffe4d1f08_SF
 pe27c1c0211b84b133e64_SF
 pe2b62b3550313a9b06ba_SF
 pe2b62b3550313a9b06ba_T_SF
+pe2e910cfef9cf58b825a
 pe2e910cfef9cf58b825a_SF
 pe2f3b005d2811935d4fe
 pe4e3ebf4bfe54dceeb31_SF
@@ -120177,7 +120033,6 @@ pee441a3f2efe61aae4f8_SF
 pee441a3f2efe61aae4f8_T_SF
 pef40f259aafeba6e1b33_SF
 pef7ad68e9676da889861_SF
-pelvis
 pf0450840d94904806f35_SF
 pf055dac2ab92f465aa9d_SF
 pf055dac2ab92f465aa9d_T_SF
@@ -121809,7 +121664,6 @@ powerparambubbles
 prevOrdered
 previousPath
 priceArray
-procedurals
 product_id
 promo_FF8Teaser
 proto
@@ -121838,7 +121692,6 @@ requestCatalogueIndex
 requiredKeys
 retailPrice
 retweeted
-ribon
 right_hexagon
 rim
 rimEmissivePainted?
@@ -124979,7 +124832,6 @@ skin_future_stainless_busted
 skin_future_stainless_busted_SF
 skin_future_stainless_busted_T
 skin_future_stainless_busted_T_SF
-skin_galacticgate_TThumbnail
 skin_galaxy_flames
 skin_galaxy_flames_SF
 skin_galaxy_flames_T
@@ -132576,11 +132428,8 @@ speed01
 speed02
 speedMultiplieradjust
 speedo Override
-sphere_normal
 spin
 spin speed
-spine_a
-spine_b
 splash_size
 spokesminimumcolor
 squares_amount

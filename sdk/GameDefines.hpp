@@ -5,7 +5,7 @@
 # File: GameDefines.hpp
 # ========================================================================================= #
 # Psyonix Build ID: 261208.8323.537086
-# Build Date: Dec  8 2026 02:40:00
+# Build Date: Dec 15 2026 09:17:29
 # ========================================================================================= #
 # Credits: ItsBranK, TheFeckless, SSLow
 # Links: www.github.com/smallest-cock/RLSDK-Generator, discord.gg/d5ahhQmJbJ
@@ -336,15 +336,15 @@ enum EClassCastFlag : uint32_t
 # ========================================================================================= #
 */
 
-#define BUILDDATE_OFFSET         static_cast<uintptr_t>(0x022F9198)
-#define GPSYONIXBUILDID_OFFSET   static_cast<uintptr_t>(0x022F9188)
-#define GMALLOC_OFFSET           static_cast<uintptr_t>(0x0240B940)
-#define GNAMES_OFFSET            static_cast<uintptr_t>(0x0253C468)
-#define GOBJECTS_OFFSET          static_cast<uintptr_t>(0x0253C4B0)
+#define BUILDDATE_OFFSET         static_cast<uintptr_t>(0x022FC198)
+#define GPSYONIXBUILDID_OFFSET   static_cast<uintptr_t>(0x022FC188)
+#define GMALLOC_OFFSET           static_cast<uintptr_t>(0x0240E940)
+#define GNAMES_OFFSET            static_cast<uintptr_t>(0x0253F468)
+#define GOBJECTS_OFFSET          static_cast<uintptr_t>(0x0253F4B0)
 
 // Game Build Info
 #define GPSYONIXBUILDID_STRING "261208.8323.537086"
-#define BUILDDATE_STRING       "Dec  8 2026 02:40:00"
+#define BUILDDATE_STRING       "Dec 15 2026 09:17:29"
 
 // Process Event
 #define ProcessEvent_Pattern	(const uint8_t*)""

@@ -8501,7 +8501,6 @@ Skin_Octane_ShantySaucy01_T_SF.upk
 Skin_Octane_ShopifyRebellion_T_SF.upk
 Skin_Octane_Sknight_T_SF.upk
 Skin_Octane_Skulls_SF.upk
-Skin_Octane_Skulls_SF.upk.bak
 Skin_Octane_Skulls_T_SF.upk
 Skin_Octane_Snowy_Peaks_T_SF.upk
 Skin_Octane_Solary_024_T_SF.upk
